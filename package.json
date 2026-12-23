@@ -1,0 +1,16 @@
+{
+  "name": "majiang-single-file",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "淮上牌局：单文件离线四人麻将（144 张国标全牌、81 番、吃碰杠、七对、抢杠胡、一炮多响、花牌、Web Audio）",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/XXXMonkey/majiang.git"
+  },
+  "homepage": "https://xxxmonkey.github.io/majiang/",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/engine.test.cjs tests/library.test.cjs"
+  }
+}
