@@ -12,6 +12,12 @@
 - 庄家：首局你坐庄；之后按 `你 → 右家 → 对家 → 左家 → 你` 轮换；圈风固定东风。
 - 分数只用于本局结算，不设目标分、不累计、不连庄。
 
+## 预览
+
+![桌面牌局](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-game.png)
+
+![手机牌局](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-game-mobile.png)
+
 ## 打开方式
 
 - Windows：双击 `majiang.html`，推荐 Chrome / Edge。
@@ -117,18 +123,18 @@ MCR 底分为 8 分。胡牌时显示每位赢家的番种、起和番、花牌�
 
 ## 截图
 
-- [开始页（桌面）](../../docs/assets/2026-12-23-majiang-start.png)
-- [牌桌（桌面）](../../docs/assets/2026-12-23-majiang-game.png)
-- [规则（桌面）](../../docs/assets/2026-12-23-majiang-rules.png)
-- [吃/碰/杠/胡选择（桌面）](../../docs/assets/2026-12-23-majiang-claim.png)
-- [补杠选择（桌面）](../../docs/assets/2026-12-23-majiang-kong.png)
-- [结算（桌面）](../../docs/assets/2026-12-23-majiang-result.png)
-- [一炮多响结算（桌面）](../../docs/assets/2026-12-23-majiang-multi-result.png)
-- [抢杠一炮多响（桌面）](../../docs/assets/2026-12-23-majiang-robbing-result.png)
-- [出牌记录（桌面）](../../docs/assets/2026-12-23-majiang-history.png)
-- [开始页（手机）](../../docs/assets/2026-12-23-majiang-start-mobile.png)
-- [牌桌（手机）](../../docs/assets/2026-12-23-majiang-game-mobile.png)
-- [结算（手机）](../../docs/assets/2026-12-23-majiang-result-mobile.png)
+- [开始页（桌面）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-start.png)
+- [牌桌（桌面）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-game.png)
+- [规则（桌面）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-rules.png)
+- [吃/碰/杠/胡选择（桌面）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-claim.png)
+- [补杠选择（桌面）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-kong.png)
+- [结算（桌面）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-result.png)
+- [一炮多响结算（桌面）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-multi-result.png)
+- [抢杠一炮多响（桌面）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-robbing-result.png)
+- [出牌记录（桌面）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-history.png)
+- [开始页（手机）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-start-mobile.png)
+- [牌桌（手机）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-game-mobile.png)
+- [结算（手机）](https://xxxmonkey.github.io/majiang/docs/assets/2026-12-23-majiang-result-mobile.png)
 
 ## 目录
 
